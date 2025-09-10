@@ -1,0 +1,22 @@
+<html>
+
+<body>
+    <script>
+        function myFunction(num) {
+            return num * 10;
+        }
+
+        function my_map(func, arr) {
+            let arr1 = []
+            for (el of arr) {
+                arr1.push(func(arr))
+            }
+            return arr1
+        }
+        const numbers = [65, 44, 12, 4];
+        const newArr = numbers.map(myFunction)
+        alert(newArr)
+    </script>
+</body>
+
+</html>

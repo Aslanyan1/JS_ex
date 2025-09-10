@@ -1,0 +1,22 @@
+<html>
+
+<body>
+    <script>
+        function my_filter(func, arr) {
+            let result = [];
+            for (let el of arr) {
+                if (func(el)) {
+                    result.push(el);
+                }
+            }
+            return result;
+        }
+
+        const numbers = [1, 2, 3, 4, 5];
+        const evens = my_filter(n => n % 2 === 0, numbers);
+        alert(evens);
+        alert(numbers);
+    </script>
+</body>
+
+</html>

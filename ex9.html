@@ -1,0 +1,30 @@
+<!-- Create a list of questions. When a question is clicked, show its answer (toggle visibility), and hide others. -->
+
+<html>
+
+<body>
+    <p id="answer"></p>
+    <ul>
+        <li onclick="show(1)">What is HTML?</li>
+        <li onclick="show(2)">What is CSS?</li>
+        <li onclick="show(3)">What is JavaScript?</li>
+        <li onclick="show(4)">What is the DOM?</li>
+        <li onclick="show(5)">What is a function?</li>
+
+    </ul>
+
+    <script>
+        const answers = {
+            1: "HTML is the HyperText Markup Language, the foundation of web pages.",
+            2: "CSS is Cascading Style Sheets, used to define the appearance of HTML elements.",
+            3: "JavaScript is a programming language for adding dynamics to a web page.",
+            4: "DOM is the Document Object Model, which JavaScript works with.",
+            5: "A function is a block of code that performs a specific task."
+        };
+        function show(n) {
+            document.getElementById("answer").innerHTML = answers[n]
+        }
+    </script>
+</body>
+
+</html>

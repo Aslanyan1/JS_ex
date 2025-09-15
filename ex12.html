@@ -1,0 +1,28 @@
+<!-- Create a button that generates a simple HTML table (3x3) dynamically using JavaScript. -->
+
+<html>
+
+<body>
+    <button onclick="gen_table()">Generate a table</button>
+    <div id="table-container"></div>
+
+    <script>
+        function gen_table() {
+            let table = document.createElement("table");
+            table.border = "1";
+
+            for (let i = 0; i < 3; i++) {
+                let row = table.insertRow();
+                for (let j = 0; j < 3; j++) {
+                    row.insertCell();
+                }
+            }
+
+            let container = document.getElementById("table-container");
+            container.innerHTML = "";
+            container.appendChild(table);
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+<!-- Create two buttons "+" and "-" with a number in between. Clicking + increases the number, clicking - decreases it. -->
+
+
+<html>
+
+<body>
+    <button onclick="add()">+</button>
+    <input type="number" id="num">
+    <button onclick="min()">-</button>
+    <script>
+        function add() {
+            let input = document.getElementById("num")
+            input.value = Number(input.value) + 1
+        }
+        function min() {
+            let input = document.getElementById("num")
+            input.value = Number(input.value) - 1
+        }
+    </script>
+</body>
+
+</html>

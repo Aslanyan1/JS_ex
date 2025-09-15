@@ -1,0 +1,21 @@
+<!-- Create a form with a text input and a submit button. Prevent form submission if the input is empty, and show an error message. -->
+
+<html>
+
+<body>
+    <input type="text" id="myinput">
+    <button onclick="alert(sending())">Send</button>
+    <script>
+        function sending() {
+            let input = document.getElementById("myinput");
+            if (input.value === "") {
+                return "Input is empty."
+            }
+            else {
+                return input.value
+            }
+        }
+    </script>
+</body>
+
+</html>

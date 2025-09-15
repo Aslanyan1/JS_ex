@@ -5,11 +5,11 @@
 <body>
     <p id="answer"></p>
     <ul>
-        <li onclick="show(1)">What is HTML?</li>
-        <li onclick="show(2)">What is CSS?</li>
-        <li onclick="show(3)">What is JavaScript?</li>
-        <li onclick="show(4)">What is the DOM?</li>
-        <li onclick="show(5)">What is a function?</li>
+        <li onclick="show(1, this)">What is HTML?</li>
+        <li onclick="show(2, this)">What is CSS?</li>
+        <li onclick="show(3, this)">What is JavaScript?</li>
+        <li onclick="show(4, this)">What is the DOM?</li>
+        <li onclick="show(5, this)">What is a function?</li>
 
     </ul>
 
@@ -21,9 +21,16 @@
             4: "DOM is the Document Object Model, which JavaScript works with.",
             5: "A function is a block of code that performs a specific task."
         };
-        function show(n) {
+        function show(n, element) {
             document.getElementById("answer").innerHTML = answers[n]
+            let elements = document.getElementsByTagName("li")
+            for (el of elements) {
+                el.style.display = "none"
+
+            }
+            element.style.display = "block"
         }
+
     </script>
 </body>
 
